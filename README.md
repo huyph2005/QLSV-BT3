@@ -1,6 +1,23 @@
 # Quản lý sinh viên (PHP thuần + Bootstrap 5 + MySQL)
 
-## Cài đặt
+## Mở nhanh trên Windows 10/11 x64
+
+Sau khi clone, nhấp đúp **MO-QLSV.cmd** ở thư mục gốc. Lần đầu chương trình giải nén [QLSV-Windows.zip](./QLSV-Windows.zip), tạo dữ liệu mẫu rồi mở trang đăng nhập trong trình duyệt. Nếu có VS Code, chương trình cũng mở thư mục mã nguồn đang chạy. Nếu chỉ tải ZIP, hãy giải nén rồi nhấp đúp **MO-QLSV.cmd** bên trong.
+
+Có thể thực hiện cả việc clone và mở dự án bằng một lệnh trong CMD hoặc PowerShell 7.
+
+```shell
+git clone https://github.com/huyph2005/QLSV-BT3.git && .\QLSV-BT3\MO-QLSV.cmd
+```
+
+- Đăng nhập quản trị với `admin` / `admin123`. Tài khoản sinh viên mẫu là `B23DCCN001` / `123456`.
+- Giữ cửa sổ QLSV mở khi dùng. Nhấn Ctrl+C hoặc đóng cửa sổ đó để dừng. Mở lại bằng cùng tệp CMD.
+- Dữ liệu nằm ở `QLSV-Windows/data/qlsv.sqlite`. Hãy sao lưu khi đã dừng ứng dụng. Những lần chạy sau giữ nguyên thư mục đã giải nén, kể cả sau khi git pull.
+- Bản Windows dùng PHP 8.4.28 và SQLite cục bộ, có sẵn giao diện ngoại tuyến. Không cần XAMPP hoặc import SQL. Nếu thiếu VCRUNTIME140.dll, cài [Microsoft Visual C++ Redistributable x64](https://aka.ms/vs/17/release/vc_redist.x64.exe).
+- Chỉ dùng để thực hành trên máy cá nhân. Gửi email cần mạng và cấu hình riêng qua hai biến môi trường `QLSV_SMTP_USER`, `QLSV_SMTP_PASS`.
+- Mã chạy trực tiếp nằm ở `QLSV-Windows/app/`. Có thể tạo lại ZIP từ mã gốc bằng `./desktop/build.ps1` trên PowerShell 7. Khi cần kiểm thử không mở cửa sổ, đặt `QLSV_HEADLESS=1`.
+
+## Cài đặt bản MySQL gốc với XAMPP
 1. Clone vào thư mục của XAMPP và tạo file cấu hình:
    ```powershell
    cd C:\xampp\htdocs

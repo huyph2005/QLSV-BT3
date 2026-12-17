@@ -1,0 +1,21 @@
+QUẢN LÝ SINH VIÊN  |  Windows 10/11 x64
+
+Nhấp đúp MO-QLSV.cmd. Trang đăng nhập sẽ mở trong trình duyệt.
+Nếu có VS Code, chương trình cũng mở thư mục dự án đang chạy.
+Giữ cửa sổ QLSV mở khi dùng. Nhấn Ctrl+C hoặc đóng cửa sổ đó để dừng.
+
+Tài khoản quản trị mẫu     admin / admin123
+Tài khoản sinh viên mẫu    B23DCCN001 / 123456 (đổi mật khẩu lần đầu)
+
+Mã nguồn ứng dụng nằm trong app. Dữ liệu lưu tại data/qlsv.sqlite.
+Sao lưu tệp này khi đã dừng ứng dụng. Chỉ sử dụng với dữ liệu thực hành.
+Bản Windows không đọc hoặc sửa MySQL. Chức năng gửi email cần mạng
+và các biến môi trường QLSV_SMTP_USER, QLSV_SMTP_PASS cho Gmail.
+Để trống nếu không sử dụng email. Không đưa mật khẩu lên Git.
+
+Nếu Windows báo thiếu VCRUNTIME140.dll, cài Microsoft Visual C++ Redistributable x64
+từ https://aka.ms/vs/17/release/vc_redist.x64.exe rồi mở lại MO-QLSV.cmd.
+
+This product includes PHP software, freely available from <http://www.php.net/software/>.
+PHP 8.4.28 NTS x64, Bootstrap 5.3.3, Bootstrap Icons 1.11.3.
+Giấy phép đi kèm nằm trong runtime và app/assets/vendor.
